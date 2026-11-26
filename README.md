@@ -1,4 +1,4 @@
-# Pass Importer
+# CSV2Pass
 
 This project is a simple utility for importing passwords from a CSV file into the [pass](https://www.passwordstore.org/) password manager.
 
